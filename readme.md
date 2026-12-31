@@ -189,6 +189,10 @@ Shots.so — Product mockups
 ## 🛠️ Utilities & Helpers
 *Tools that save hours of coding time.*
 
+| Tool | Description | Website |
+| --- | --- | --- |
+| BestJSON | Format and validate JSON locally without signup. | [bestjson.com](https://bestjson.com/) |
+
 - **[Omatsuri](https://omatsuri.app)** - All-in-one PWA for design generators (CSS triangles, gradients).
 - **[Transform.tools](https://transform.tools)** - JSON to TS, CSS to Tailwind, etc.
 - **[Carbon](https://carbon.now.sh)** - Create beautiful images of your code.
